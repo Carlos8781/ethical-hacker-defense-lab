@@ -97,6 +97,7 @@ Os scripts são deliberadamente limitados a verificações locais e a alvos auto
 - [Dia 068 — Validação local de política de capacidade para logs](daily/068-validacao-politica-capacidade-logs-local.md)
 - [Dia 069 — Verificação local de integridade de arquivos gzip de logs](daily/069-validacao-integridade-arquivos-gzip-logs.md)
 - [Dia 070 — Revisão local da configuração de core dumps](daily/070-revisao-config-core-dumps-local.md)
+- [Dia 071 — Revisão local de auditoria do PowerShell](daily/071-revisao-logging-powershell-local.md)
 
 ## Licença
 
