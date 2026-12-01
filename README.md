@@ -99,6 +99,7 @@ Os scripts são deliberadamente limitados a verificações locais e a alvos auto
 - [Dia 070 — Revisão local da configuração de core dumps](daily/070-revisao-config-core-dumps-local.md)
 - [Dia 071 — Revisão local de auditoria do PowerShell](daily/071-revisao-logging-powershell-local.md)
 - [Dia 072 — Revisão local do modo de arquivos sensíveis](daily/072-revisao-modo-arquivo-sensivel-local.md)
+- [Dia 073 — Revisão local de opções de montagem em `fstab`](daily/073-revisao-opcoes-montagem-fstab-local.md)
 
 ## Licença
 
