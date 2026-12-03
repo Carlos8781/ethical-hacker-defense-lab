@@ -101,6 +101,7 @@ Os scripts são deliberadamente limitados a verificações locais e a alvos auto
 - [Dia 072 — Revisão local do modo de arquivos sensíveis](daily/072-revisao-modo-arquivo-sensivel-local.md)
 - [Dia 073 — Revisão local de opções de montagem em `fstab`](daily/073-revisao-opcoes-montagem-fstab-local.md)
 - [Dia 074 — Revisão local segura de arquivo TAR antes da restauração](daily/074-revisao-segura-arquivo-tar-local.md)
+- [Dia 075 — Verificação local da atualidade de backups](daily/075-verificacao-atualidade-backup-local.md)
 
 ## Licença
 
