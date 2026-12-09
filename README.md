@@ -107,6 +107,7 @@ Os scripts são deliberadamente limitados a verificações locais e a alvos auto
 - [Dia 078 — Validação local de política de upload](daily/078-validacao-politica-upload-local.md)
 - [Dia 079 — Revisão local de hardening de manifesto de Pod](daily/079-revisao-hardening-manifesto-pod-local.md)
 - [Dia 080 — Validação local de política de retenção de backups](daily/080-validacao-politica-retencao-backups-local.md)
+- [Dia 081 — Validação local de política de autenticação](daily/081-validacao-politica-autenticacao-local.md)
 
 ## Licença
 
