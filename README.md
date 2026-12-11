@@ -109,6 +109,7 @@ Os scripts são deliberadamente limitados a verificações locais e a alvos auto
 - [Dia 080 — Validação local de política de retenção de backups](daily/080-validacao-politica-retencao-backups-local.md)
 - [Dia 081 — Validação local de política de autenticação](daily/081-validacao-politica-autenticacao-local.md)
 - [Dia 082 — Validação local de política do ciclo de vida de chaves de API](daily/082-validacao-politica-ciclo-vida-chaves-api-local.md)
+- [Dia 083 — Validação local de plano de comunicação de incidentes](daily/083-validacao-plano-comunicacao-incidentes-local.md)
 
 ## Licença
 
