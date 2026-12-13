@@ -111,6 +111,7 @@ Os scripts são deliberadamente limitados a verificações locais e a alvos auto
 - [Dia 082 — Validação local de política do ciclo de vida de chaves de API](daily/082-validacao-politica-ciclo-vida-chaves-api-local.md)
 - [Dia 083 — Validação local de plano de comunicação de incidentes](daily/083-validacao-plano-comunicacao-incidentes-local.md)
 - [Dia 084 — Validação local de matriz de privilégios mínimos](daily/084-validacao-matriz-privilegios-local.md)
+- [Dia 085 — Revisão local de exceções de segurança](daily/085-revisao-excecoes-seguranca-local.md)
 
 ## Licença
 
