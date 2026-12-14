@@ -112,6 +112,7 @@ Os scripts são deliberadamente limitados a verificações locais e a alvos auto
 - [Dia 083 — Validação local de plano de comunicação de incidentes](daily/083-validacao-plano-comunicacao-incidentes-local.md)
 - [Dia 084 — Validação local de matriz de privilégios mínimos](daily/084-validacao-matriz-privilegios-local.md)
 - [Dia 085 — Revisão local de exceções de segurança](daily/085-revisao-excecoes-seguranca-local.md)
+- [Dia 086 — Validação local de logs JSONL sem expor eventos](daily/086-validacao-logs-jsonl-local.md)
 
 ## Licença
 
