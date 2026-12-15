@@ -113,6 +113,7 @@ Os scripts são deliberadamente limitados a verificações locais e a alvos auto
 - [Dia 084 — Validação local de matriz de privilégios mínimos](daily/084-validacao-matriz-privilegios-local.md)
 - [Dia 085 — Revisão local de exceções de segurança](daily/085-revisao-excecoes-seguranca-local.md)
 - [Dia 086 — Validação local de logs JSONL sem expor eventos](daily/086-validacao-logs-jsonl-local.md)
+- [Dia 087 — Validação local de baseline TLS declarativo](daily/087-validacao-baseline-tls-local.md)
 
 ## Licença
 
