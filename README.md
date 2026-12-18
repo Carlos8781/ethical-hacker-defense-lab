@@ -116,6 +116,7 @@ Os scripts são deliberadamente limitados a verificações locais e a alvos auto
 - [Dia 087 — Validação local de baseline TLS declarativo](daily/087-validacao-baseline-tls-local.md)
 - [Dia 088 — Verificação local de manifesto de evidências](daily/088-verificacao-manifesto-evidencias-local.md)
 - [Dia 089 — Revisão local de permissões em cópias de backup](daily/089-revisao-permissoes-backup-local.md)
+- [Dia 090 — Revisão local de configurações Git de hooks e filtros](daily/090-revisao-configuracoes-hooks-filtros-git-local.md)
 
 ## Licença
 
