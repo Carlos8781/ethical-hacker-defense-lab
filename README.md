@@ -117,6 +117,7 @@ Os scripts são deliberadamente limitados a verificações locais e a alvos auto
 - [Dia 088 — Verificação local de manifesto de evidências](daily/088-verificacao-manifesto-evidencias-local.md)
 - [Dia 089 — Revisão local de permissões em cópias de backup](daily/089-revisao-permissoes-backup-local.md)
 - [Dia 090 — Revisão local de configurações Git de hooks e filtros](daily/090-revisao-configuracoes-hooks-filtros-git-local.md)
+- [Dia 091 — Revisão estática de chamadas sensíveis em Python local](daily/091-revisao-estatica-chamadas-python-locais.md)
 
 ## Licença
 
