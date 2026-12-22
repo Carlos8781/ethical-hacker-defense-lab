@@ -119,6 +119,7 @@ Os scripts são deliberadamente limitados a verificações locais e a alvos auto
 - [Dia 090 — Revisão local de configurações Git de hooks e filtros](daily/090-revisao-configuracoes-hooks-filtros-git-local.md)
 - [Dia 091 — Revisão estática de chamadas sensíveis em Python local](daily/091-revisao-estatica-chamadas-python-locais.md)
 - [Dia 092 — Revisão offline de scripts de ciclo de vida do npm](daily/092-revisao-scripts-ciclo-vida-npm-local.md)
+- [Dia 093 — Revisão local de permissões de gravação em configurações](daily/093-revisao-permissoes-gravacao-config-local.md)
 
 ## Licença
 
