@@ -120,6 +120,7 @@ Os scripts são deliberadamente limitados a verificações locais e a alvos auto
 - [Dia 091 — Revisão estática de chamadas sensíveis em Python local](daily/091-revisao-estatica-chamadas-python-locais.md)
 - [Dia 092 — Revisão offline de scripts de ciclo de vida do npm](daily/092-revisao-scripts-ciclo-vida-npm-local.md)
 - [Dia 093 — Revisão local de permissões de gravação em configurações](daily/093-revisao-permissoes-gravacao-config-local.md)
+- [Dia 094 — Revisão local de `umask` em scripts de backup sensíveis](daily/094-revisao-umask-backups-sensiveis-local.md)
 
 ## Licença
 
