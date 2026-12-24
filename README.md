@@ -121,6 +121,7 @@ Os scripts são deliberadamente limitados a verificações locais e a alvos auto
 - [Dia 092 — Revisão offline de scripts de ciclo de vida do npm](daily/092-revisao-scripts-ciclo-vida-npm-local.md)
 - [Dia 093 — Revisão local de permissões de gravação em configurações](daily/093-revisao-permissoes-gravacao-config-local.md)
 - [Dia 094 — Revisão local de `umask` em scripts de backup sensíveis](daily/094-revisao-umask-backups-sensiveis-local.md)
+- [Dia 095 — Revisão local de diretivas de hardening do OpenSSH](daily/095-revisao-local-baseline-sshd.md)
 
 ## Licença
 
