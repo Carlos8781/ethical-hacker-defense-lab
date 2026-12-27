@@ -124,6 +124,7 @@ Os scripts são deliberadamente limitados a verificações locais e a alvos auto
 - [Dia 095 — Revisão local de diretivas de hardening do OpenSSH](daily/095-revisao-local-baseline-sshd.md)
 - [Dia 096 — Verificação local de validade de certificado PEM](daily/096-revisao-local-validade-certificado-pem.md)
 - [Dia 097 — Revisão local de exclusões de segredos no `.dockerignore`](daily/097-revisao-dockerignore-segredos-local.md)
+- [Dia 098 — Revisão local de permissões de arquivos de configuração](daily/098-revisao-permissoes-config-segura-local.md)
 
 ## Licença
 
