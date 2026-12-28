@@ -125,6 +125,7 @@ Os scripts são deliberadamente limitados a verificações locais e a alvos auto
 - [Dia 096 — Verificação local de validade de certificado PEM](daily/096-revisao-local-validade-certificado-pem.md)
 - [Dia 097 — Revisão local de exclusões de segredos no `.dockerignore`](daily/097-revisao-dockerignore-segredos-local.md)
 - [Dia 098 — Revisão local de permissões de arquivos de configuração](daily/098-revisao-permissoes-config-segura-local.md)
+- [Dia 099 — Validação local de política CORS declarativa](daily/099-validacao-politica-cors-local.md)
 
 ## Licença
 
