@@ -126,6 +126,7 @@ Os scripts são deliberadamente limitados a verificações locais e a alvos auto
 - [Dia 097 — Revisão local de exclusões de segredos no `.dockerignore`](daily/097-revisao-dockerignore-segredos-local.md)
 - [Dia 098 — Revisão local de permissões de arquivos de configuração](daily/098-revisao-permissoes-config-segura-local.md)
 - [Dia 099 — Validação local de política CORS declarativa](daily/099-validacao-politica-cors-local.md)
+- [Dia 100 — Validação local de integridade de evidências de incidente](daily/100-validacao-integridade-evidencias-incidente-local.md)
 
 ## Licença
 
