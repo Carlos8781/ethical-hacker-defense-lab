@@ -130,6 +130,7 @@ Os scripts são deliberadamente limitados a verificações locais e a alvos auto
 - [Dia 101 — Validação offline de cabeçalhos de segurança HTTP](daily/101-validacao-cabecalhos-seguranca-http-local.md)
 - [Dia 102 — Validação local de política de rotação de logs](daily/102-validacao-politica-rotacao-logs-local.md)
 - [Dia 103 — Validação local de política de timeout de sessão](daily/103-validacao-politica-timeout-sessao-local.md)
+- [Dia 104 — Validação local de política de limitação de requisições](daily/104-validacao-politica-rate-limiting-local.md)
 
 ## Licença
 
